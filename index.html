@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple Blog</title>
+    <style>
+        /* --- Basic Setup & Utility Classes --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f1f1f1;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Header --- */
+.site-header {
+    background-color: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-header h1 {
+    font-size: 24px;
+    color: #333;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin-left: 20px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+}
+
+/* --- Main Content Layout --- */
+.site-main {
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 20px;
+}
+
+.main-content {
+    flex: 3;
+    padding-right: 20px;
+}
+
+.sidebar {
+    flex: 1;
+}
+
+/* --- Blog Post Styling --- */
+.blog-post {
+    background-color: #fff;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.post-title {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.post-meta {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.post-image {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background-color: #333;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.read-more:hover {
+    background-color: #555;
+}
+
+/* --- Sidebar Styling --- */
+.about-card, .popular-posts-card {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.about-card h3, .popular-posts-card h3 {
+    margin-bottom: 15px;
+}
+
+.author-image {
+    display: block;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.popular-posts-card ul {
+    list-style: none;
+}
+
+.popular-posts-card li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.popular-posts-card li:last-child {
+    border-bottom: none;
+}
+
+.popular-posts-card a {
+    text-decoration: none;
+    color: #333;
+}
+
+.popular-posts-card a:hover {
+    text-decoration: underline;
+}
+
+/* --- Footer --- */
+.site-footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .site-main {
+        flex-direction: column;
+    }
+    
+    .main-content {
+        padding-right: 0;
+    }
+    
+    .site-header .container {
+        flex-direction: column;
+    }
+
+    .main-nav {
+        margin-top: 15px;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main-nav li {
+        margin: 5px 0;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <h1>My Awesome Blog</h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container site-main">
+        <div class="main-content">
+            <article class="blog-post">
+                <h2 class="post-title">First Blog Post Title</h2>
+                <p class="post-meta">Published on <time datetime="2025-10-01">October 1, 2025</time> by **John Doe**</p>
+                <img src="https://via.placeholder.com/800x400" alt="Placeholder image for blog post" class="post-image">
+                <p>This is the first paragraph of the blog post. It contains some introductory text to set the stage for the main content. This simple blog template uses only HTML and CSS to give you a clean, functional layout.</p>
+                <p>Here is some more content to expand on the topic. You can add images, links, and other formatting here. The layout is designed to be responsive, so it will look good on both desktop and mobile devices.</p>
+                <a href="#" class="read-more">Read More &raquo;</a>
+            </article>
+
+            <article class="blog-post">
+                <h2 class="post-title">Second Blog Post Title</h2>
+                <p class="post-meta">Published on <time datetime="2025-09-25">September 25, 2025</time> by **Jane Doe**</p>
+                <img src="https://via.placeholder.com/800x400" alt="Placeholder image for blog post" class="post-image">
+                <p>This is the second post on the blog. It's a great example of how to structure your content using the provided template. Just copy and paste this article block to add more posts.</p>
+                <a href="#" class="read-more">Read More &raquo;</a>
+            </article>
+        </div>
+
+        <aside class="sidebar">
+            <div class="about-card">
+                <h3>About Me</h3>
+                <img src="https://via.placeholder.com/100x100" alt="Author's profile picture" class="author-image">
+                <p>A brief bio about the author goes here. You can update this section to introduce yourself and your blog.</p>
+            </div>
+            <div class="popular-posts-card">
+                <h3>Popular Posts</h3>
+                <ul>
+                    <li><a href="#">First Blog Post Title</a></li>
+                    <li><a href="#">Another Great Post</a></li>
+                    <li><a href="#">Simple Responsive Design</a></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 My Simple Blog. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
